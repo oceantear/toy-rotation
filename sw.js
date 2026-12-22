@@ -1,5 +1,5 @@
 // 離線快取。VERSION 與 FILES 由 tool/build_pwa.sh 在建置後填入。
-const VERSION = "toy-001f37bf4aa2";
+const VERSION = "toy-d42a4cfa5775";
 const FILES = ["assets/AssetManifest.bin", "assets/AssetManifest.bin.json", "assets/AssetManifest.json", "assets/FontManifest.json", "assets/fonts/MaterialIcons-Regular.otf", "assets/packages/cupertino_icons/assets/CupertinoIcons.ttf", "assets/shaders/ink_sparkle.frag", "favicon.png", "flutter.js", "flutter_bootstrap.js", "icons/Icon-192.png", "icons/Icon-512.png", "icons/Icon-maskable-192.png", "icons/Icon-maskable-512.png", "icons/apple-touch-icon.png", "index.html", "main.dart.js", "manifest.json", "version.json"];
 
 // 安裝時就把所有檔案存好，第一次開啟完成後即可離線使用。
